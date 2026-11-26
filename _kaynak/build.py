@@ -23,6 +23,39 @@ if YEDEK:
     I.GSC_DOGRULAMA = ""
     SITE = os.environ.get("MC_CIKTI") or SITE
 
+# ---------- sayfa metinleri (ikinci alan adı bunları icerik_org.py ile değiştirir) ----------
+M = dict(
+    menu_hizmet="Hizmetler", menu_guven="Güvenli açma", menu_nasil="Nasıl çalışır", menu_bolge="Bölgeler", menu_soru="Sorular",
+    menu_ara="Ara", tepe_kucuk="7/24 usta hattı",
+    id_hizmet="hizmetler", id_guven="guvenli-acma", id_nasil="nasil", id_bolge="bolgeler", id_soru="sorular",
+    giris_ust=None,
+    h1='Kapıda mı kaldınız? <em>En yakın çilingir</em> bir telefon uzağınızda',
+    giris="Ev, işyeri ve araç kapısı açma; kilit, barel ve çelik kapı kilidi değişimi. Gece, hafta sonu ve bayramda arayın, kapınızı kilide zarar vermemeye özen göstererek açalım.",
+    giris_ara="Hemen ara", rozet1="Ev ve araç kapısı açma", rozet2="Kimlik teyidiyle güvenli açma", saat_alt="gece · hafta sonu · bayram",
+    hiz_ust="Hizmetler", hiz_h2="Evden araca, kapıdan kasaya çilingir hizmetleri",
+    hiz_p="Kapı açmadan kilit değişimine kadar tek numara: arayın, ücreti ve geliş bilgisini hemen söyleyelim.", hiz_link="Hemen arayın →",
+    guv_ust="Güvenli kapı açma", guv_h2="Kapıyı açmak kolay, doğru kişiye açmak önemli",
+    guv_p="Her işte aynı dört kurala uyarız; böylece hem kapınız açılır hem de güvenliğiniz korunur.",
+    guv_not_b="Sahiplik teyidi", guv_not="Sahipliği doğrulanamayan kapı ve araç açılmaz.",
+    nas_ust="Nasıl çalışır", nas_h2="Dört adımda kapınız açık", nas_p="Ücreti duymadan ve onay vermeden hiçbir kilit sökülmez, değiştirilmez.",
+    bol_ust="Hizmet bölgeleri", bol_h2="Size en yakın çilingir",
+    bol_p="Adresinizi söyleyin, ne zaman gelinebileceğini hemen bildirelim. Ev, işyeri ve oto çilingir hizmeti verdiğimiz bölgeler:",
+    bol_ek=" çilingir", bol_ara=" için ara",
+    sss_ust="Sık sorulanlar", sss_h2="Aklınıza takılanlar", sss_p="Cevabını bulamadığınız soruyu ustaya doğrudan sorun.",
+    dikkat="<b>Kapıda kaldıysanız:</b> Ocakta yemek, açık musluk veya içeride küçük çocuk varsa bunu arayınca ilk cümlede söyleyin. Acil durumda 112'yi arayın.",
+    cag_h2="Kapıda kalmayın, en yakın çilingiri arayın", cag_p="Adresinizi ve sorunu söyleyin; ücreti ve geliş bilgisini hemen bildirelim.",
+    cag_wa="WhatsApp'tan yazın", kunye="Künye",
+    dip_p="{slogan}: ev ve araç kapısı açma, kilit ve barel değişimi, çelik kapı kilidi ve anahtar kopyalama. Usta {usta}.",
+    dip_hizmet="Hizmetler", dip_bolge="Bölgeler", dip_ulas="Bize ulaşın", dip_bilgi="Bilgi", dip_wa="WhatsApp'tan yazın",
+    dip_not="Kapı ve araç açma kimlik ve sahiplik teyidiyle yapılır.", mobil_ara="Hemen ara",
+)
+if YEDEK:  # ikinci alan adı: farklı menü adları ve farklı anlatım
+    import icerik_org as O  # noqa: E402
+    for _k in dir(O):
+        if _k.isupper() and _k != "M":
+            setattr(I, _k, getattr(O, _k))
+    M.update(O.M)
+
 
 def rakamlar(s):
     return "".join(ch for ch in s if ch.isdigit())
@@ -223,14 +256,14 @@ def tepe(ana=True):
 <div class="mc-sar mc-tepe__ic">
 {marka()}
 <nav class="mc-gezinti" id="mc-gezinti" aria-label="Site menüsü">
-<a href="{on}#hizmetler">Hizmetler</a>
-<a href="{on}#guvenli-acma">Güvenli açma</a>
-<a href="{on}#nasil">Nasıl çalışır</a>
-<a href="{on}#bolgeler">Bölgeler</a>
-<a href="{on}#sorular">Sorular</a>
-<a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="menu">{svg("tel")}Ara</a>
+<a href="{on}#{M["id_hizmet"]}">{M["menu_hizmet"]}</a>
+<a href="{on}#{M["id_guven"]}">{M["menu_guven"]}</a>
+<a href="{on}#{M["id_nasil"]}">{M["menu_nasil"]}</a>
+<a href="{on}#{M["id_bolge"]}">{M["menu_bolge"]}</a>
+<a href="{on}#{M["id_soru"]}">{M["menu_soru"]}</a>
+<a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="menu">{svg("tel")}{M["menu_ara"]}</a>
 </nav>
-<a class="mc-tepe__tel" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="tepe"><span>{svg("tel")}</span><div><small>7/24 usta hattı</small>{h(TEL_YAZI)}</div></a>
+<a class="mc-tepe__tel" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="tepe"><span>{svg("tel")}</span><div><small>{M["tepe_kucuk"]}</small>{h(TEL_YAZI)}</div></a>
 <button class="mc-hamburger" type="button" aria-controls="mc-gezinti" aria-expanded="false" aria-label="Menü">{svg("menu")}</button>
 </div>
 </header>
@@ -246,29 +279,29 @@ GIZLI = '''<div aria-hidden="true" style="position:absolute;width:1px;height:1px
 
 
 def dip():
-    hizmetler = "".join(f'<li><a href="index.html#hizmetler">{h(b)}</a></li>' for _, b, _, _ in I.HIZMETLER)
-    bolgeler = "".join(f'<li><a href="index.html#bolge-{ad.lower().replace("ı", "i")}">{h(ad)} çilingir</a></li>' for ad, _, _ in I.BOLGELER)
+    hizmetler = "".join(f'<li><a href="index.html#{M["id_hizmet"]}">{h(b)}</a></li>' for _, b, _, _ in I.HIZMETLER)
+    bolgeler = "".join(f'<li><a href="index.html#bolge-{ad.lower().replace("ı", "i")}">{h(ad)}{M["bol_ek"]}</a></li>' for ad, _, _ in I.BOLGELER)
     unvan = f" · {h(I.UNVAN)}" if I.UNVAN else ""
     adres = f"<li>{h(I.ADRES)}</li>" if I.ADRES else ""
-    wa_satir = f'<li><a href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="dip">WhatsApp\'tan yazın</a></li>' if WA else ""
+    wa_satir = f'<li><a href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="dip">{M["dip_wa"]}</a></li>' if WA else ""
     return f'''<footer class="mc-alt">
 <div class="mc-sar">
 <div class="mc-alt__izgara">
 <div>{marka(ters=True)}
-<p style="margin-top:16px">{h(I.SLOGAN)}: ev ve araç kapısı açma, kilit ve barel değişimi, çelik kapı kilidi ve anahtar kopyalama. Usta {h(I.YETKILI)}.</p>
+<p style="margin-top:16px">{h(M["dip_p"].format(slogan=I.SLOGAN, usta=I.YETKILI))}</p>
 <a class="mc-alt__tel" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="dip">{svg("tel")}{h(TEL_YAZI)}</a></div>
-<div><h4>Hizmetler</h4><ul>{hizmetler}</ul></div>
-<div><h4>Bölgeler</h4><ul>{bolgeler}</ul><h4 style="margin-top:22px">Bize ulaşın</h4><ul>{wa_satir}<li>{h(I.SAAT)}</li>{adres}</ul></div>
-<div><h4>Bilgi</h4><ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="iletisim.html">İletişim</a></li><li><a href="hizmet-kosullari.html">Hizmet koşulları</a></li><li><a href="gizlilik.html">Gizlilik ve KVKK</a></li><li><a href="cerez-politikasi.html">Çerez politikası</a></li></ul></div>
+<div><h4>{M["dip_hizmet"]}</h4><ul>{hizmetler}</ul></div>
+<div><h4>{M["dip_bolge"]}</h4><ul>{bolgeler}</ul><h4 style="margin-top:22px">{M["dip_ulas"]}</h4><ul>{wa_satir}<li>{h(I.SAAT)}</li>{adres}</ul></div>
+<div><h4>{M["dip_bilgi"]}</h4><ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="iletisim.html">İletişim</a></li><li><a href="hizmet-kosullari.html">Hizmet koşulları</a></li><li><a href="gizlilik.html">Gizlilik ve KVKK</a></li><li><a href="cerez-politikasi.html">Çerez politikası</a></li></ul></div>
 </div>
-<div class="mc-alt__dip"><span>© <span data-yil>2026</span> {h(I.FIRMA)}{unvan}</span><span>Kapı ve araç açma kimlik ve sahiplik teyidiyle yapılır.</span></div>
+<div class="mc-alt__dip"><span>© <span data-yil>2026</span> {h(I.FIRMA)}{unvan}</span><span>{M["dip_not"]}</span></div>
 </div>
 </footer>
 '''
 
 
 def mobil_cubuk():
-    return (f'<div class="mc-mobil"><a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="mobil">{svg("tel")}Hemen ara</a>'
+    return (f'<div class="mc-mobil"><a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="mobil">{svg("tel")}{M["mobil_ara"]}</a>'
             f'<a class="mc-dugme mc-dugme--wa" href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="mobil">{svg("wa")}WhatsApp</a></div>\n')
 
 
@@ -311,17 +344,17 @@ def ana_sayfa():
 <div class="mc-hizmet__foto">{foto(dosya, baslik + " yapan çilingir ustası", "(max-width:620px) 92vw, (max-width:1000px) 45vw, 370px") or bos(ikon, baslik)}</div>
 <span class="mc-hizmet__no">{sira:02d}</span>
 <div class="mc-hizmet__govde"><h3>{svg(ikon)}{h(baslik)}</h3><p>{h(metin)}</p>
-<a href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="hizmet-{sira}">Hemen arayın →</a></div>
+<a href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="hizmet-{sira}">{M["hiz_link"]}</a></div>
 </article>''' for sira, (ikon, baslik, metin, dosya) in enumerate(I.HIZMETLER, 1))
     kurallar = "\n".join(f'<div class="mc-kural"><span class="mc-kural__ikon">{svg(ikon)}</span><h3>{h(b)}</h3><p>{h(m)}</p></div>' for ikon, b, m in I.GUVEN)
     adimlar = "\n".join(f"<li><h3>{h(b)}</h3><p>{h(m)}</p></li>" for b, m in I.ADIMLAR)
     ilkeler = "\n".join(f'<div class="mc-ilke">{svg(ikon)}<div><h3>{h(b)}</h3><p>{h(m)}</p></div></div>' for ikon, b, m in I.ILKELER)
     bolgeler = "\n".join(
         f'''<article class="mc-bolge" id="bolge-{ad.lower().replace("ı", "i")}">
-<div class="mc-bolge__ust"><span>İzmir</span><h3>{h(ad)} çilingir</h3></div>
+<div class="mc-bolge__ust"><span>İzmir</span><h3>{h(ad)}{M["bol_ek"]}</h3></div>
 <div class="mc-bolge__ic"><p>{h(acik)}</p>
 <ul class="mc-semtler">{"".join(f"<li>{h(s)}</li>" for s in semtler)}</ul>
-<a class="mc-dugme mc-dugme--hat" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="bolge-{ad.lower()}">{svg("tel")}{h(ad)} için ara</a></div>
+<a class="mc-dugme mc-dugme--hat" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="bolge-{ad.lower()}">{svg("tel")}{h(ad)}{M["bol_ara"]}</a></div>
 </article>''' for ad, acik, semtler in I.BOLGELER)
     sorular = "\n".join(f'<details class="mc-soru"><summary>{h(s)}<i aria-hidden="true"></i></summary><p>{h(c)}</p></details>' for s, c in I.SSS)
     kunye = [("Firma", h(I.FIRMA)), ("Usta", h(I.YETKILI))]
@@ -337,54 +370,54 @@ def ana_sayfa():
 <section class="mc-giris" aria-labelledby="baslik">
 <div class="mc-sar mc-giris__izgara">
 <div>
-<span class="mc-ust-baslik mc-ust-baslik--ters">{h(I.SLOGAN)} · 7/24</span>
-<h1 id="baslik">Kapıda mı kaldınız? <em>En yakın çilingir</em> bir telefon uzağınızda</h1>
-<p class="mc-giris__ozet">Ev, işyeri ve araç kapısı açma; kilit, barel ve çelik kapı kilidi değişimi. Gece, hafta sonu ve bayramda arayın, kapınızı kilide zarar vermemeye özen göstererek açalım.</p>
+<span class="mc-ust-baslik mc-ust-baslik--ters">{h(M["giris_ust"] or I.SLOGAN + " · 7/24")}</span>
+<h1 id="baslik">{M["h1"]}</h1>
+<p class="mc-giris__ozet">{h(M["giris"])}</p>
 <div class="mc-giris__dugmeler">
-<a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="giris">{svg("tel")}Hemen ara</a>
+<a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="giris">{svg("tel")}{M["giris_ara"]}</a>
 <a class="mc-dugme mc-dugme--wa" href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="giris">{svg("wa")}WhatsApp</a>
 </div>
-<ul class="mc-rozetler"><li>{svg("kapi")}Ev ve araç kapısı açma</li><li>{svg("kimlik")}Kimlik teyidiyle güvenli açma</li></ul>
+<ul class="mc-rozetler"><li>{svg("kapi")}{h(M["rozet1"])}</li><li>{svg("kimlik")}{h(M["rozet2"])}</li></ul>
 </div>
 <div class="mc-giris__foto">
 {hero_foto}
-<div class="mc-saat"><b>7/24</b><span>gece · hafta sonu · bayram</span></div>
+<div class="mc-saat"><b>7/24</b><span>{h(M["saat_alt"])}</span></div>
 <a class="mc-usta" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="giris-kart"><span class="mc-usta__ikon">{svg("tel")}</span><span><small>Usta {h(I.YETKILI)}</small><b>{h(TEL_YAZI)}</b></span></a>
 </div>
 </div>
 </section>
 
-<section class="mc-bolum mc-bolum--krem" id="hizmetler" aria-labelledby="hizmet-baslik">
+<section class="mc-bolum mc-bolum--krem" id="{M["id_hizmet"]}" aria-labelledby="hizmet-baslik">
 <div class="mc-sar">
-<div class="mc-baslik"><div><span class="mc-ust-baslik">Hizmetler</span><h2 id="hizmet-baslik">Evden araca, kapıdan kasaya çilingir hizmetleri</h2></div>
-<p>Kapı açmadan kilit değişimine kadar tek numara: arayın, ücreti ve geliş bilgisini hemen söyleyelim.</p></div>
+<div class="mc-baslik"><div><span class="mc-ust-baslik">{h(M["hiz_ust"])}</span><h2 id="hizmet-baslik">{h(M["hiz_h2"])}</h2></div>
+<p>{h(M["hiz_p"])}</p></div>
 <div class="mc-hizmet-izgara">
 {hizmet_kartlari}
 </div>
 </div>
 </section>
 
-<section class="mc-bolum" id="guvenli-acma" aria-labelledby="guven-baslik">
+<section class="mc-bolum" id="{M["id_guven"]}" aria-labelledby="guven-baslik">
 <div class="mc-sar mc-guven">
 <div>
-<span class="mc-ust-baslik">Güvenli kapı açma</span>
-<h2 id="guven-baslik">Kapıyı açmak kolay, doğru kişiye açmak önemli</h2>
-<p class="mc-guven__giris">Her işte aynı dört kurala uyarız; böylece hem kapınız açılır hem de güvenliğiniz korunur.</p>
+<span class="mc-ust-baslik">{h(M["guv_ust"])}</span>
+<h2 id="guven-baslik">{h(M["guv_h2"])}</h2>
+<p class="mc-guven__giris">{h(M["guv_p"])}</p>
 <div class="mc-guven__liste">
 {kurallar}
 </div>
 </div>
 <div class="mc-guven__foto">
 {guven_foto}
-<div class="mc-guven__not"><b>Sahiplik teyidi</b>Sahipliği doğrulanamayan kapı ve araç açılmaz.</div>
+<div class="mc-guven__not"><b>{h(M["guv_not_b"])}</b>{h(M["guv_not"])}</div>
 </div>
 </div>
 </section>
 
-<section class="mc-bolum mc-bolum--koyu" id="nasil" aria-labelledby="nasil-baslik">
+<section class="mc-bolum mc-bolum--koyu" id="{M["id_nasil"]}" aria-labelledby="nasil-baslik">
 <div class="mc-sar">
-<div class="mc-baslik"><div><span class="mc-ust-baslik mc-ust-baslik--ters">Nasıl çalışır</span><h2 id="nasil-baslik">Dört adımda kapınız açık</h2></div>
-<p>Ücreti duymadan ve onay vermeden hiçbir kilit sökülmez, değiştirilmez.</p></div>
+<div class="mc-baslik"><div><span class="mc-ust-baslik mc-ust-baslik--ters">{h(M["nas_ust"])}</span><h2 id="nasil-baslik">{h(M["nas_h2"])}</h2></div>
+<p>{h(M["nas_p"])}</p></div>
 <div class="mc-surec">
 <ol class="mc-adimlar">
 {adimlar}
@@ -396,23 +429,23 @@ def ana_sayfa():
 </div>
 </section>
 
-<section class="mc-bolum" id="bolgeler" aria-labelledby="bolge-baslik">
+<section class="mc-bolum" id="{M["id_bolge"]}" aria-labelledby="bolge-baslik">
 <div class="mc-sar">
-<div class="mc-baslik"><div><span class="mc-ust-baslik">Hizmet bölgeleri</span><h2 id="bolge-baslik">Size en yakın çilingir</h2></div>
-<p>Adresinizi söyleyin, ne zaman gelinebileceğini hemen bildirelim. Ev, işyeri ve oto çilingir hizmeti verdiğimiz bölgeler:</p></div>
+<div class="mc-baslik"><div><span class="mc-ust-baslik">{h(M["bol_ust"])}</span><h2 id="bolge-baslik">{h(M["bol_h2"])}</h2></div>
+<p>{h(M["bol_p"])}</p></div>
 <div class="mc-bolge-izgara">
 {bolgeler}
 </div>
 </div>
 </section>
 
-<section class="mc-bolum mc-bolum--krem" id="sorular" aria-labelledby="soru-baslik">
+<section class="mc-bolum mc-bolum--krem" id="{M["id_soru"]}" aria-labelledby="soru-baslik">
 <div class="mc-sar mc-sar--dar mc-sss">
-<span class="mc-ust-baslik" style="display:table;margin-inline:auto">Sık sorulanlar</span>
-<h2 id="soru-baslik">Aklınıza takılanlar</h2>
-<p class="mc-sss__alt">Cevabını bulamadığınız soruyu ustaya doğrudan sorun.</p>
+<span class="mc-ust-baslik" style="display:table;margin-inline:auto">{h(M["sss_ust"])}</span>
+<h2 id="soru-baslik">{h(M["sss_h2"])}</h2>
+<p class="mc-sss__alt">{h(M["sss_p"])}</p>
 {sorular}
-<p class="mc-dikkat"><b>Kapıda kaldıysanız:</b> Ocakta yemek, açık musluk veya içeride küçük çocuk varsa bunu arayınca ilk cümlede söyleyin. Acil durumda 112'yi arayın.</p>
+<p class="mc-dikkat">{M["dikkat"]}</p>
 </div>
 </section>
 
@@ -420,14 +453,14 @@ def ana_sayfa():
 <div class="mc-sar">
 <div class="mc-cagri">
 <div>
-<h2 id="iletisim-baslik">Kapıda kalmayın, en yakın çilingiri arayın</h2>
-<p>Adresinizi ve sorunu söyleyin; ücreti ve geliş bilgisini hemen bildirelim.</p>
+<h2 id="iletisim-baslik">{h(M["cag_h2"])}</h2>
+<p>{h(M["cag_p"])}</p>
 <a class="mc-cagri__tel" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="cagri">{h(TEL_YAZI)}</a>
 <div class="mc-giris__dugmeler" style="margin:0">
-<a class="mc-dugme mc-dugme--wa" href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="cagri">{svg("wa")}WhatsApp'tan yazın</a>
+<a class="mc-dugme mc-dugme--wa" href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="cagri">{svg("wa")}{h(M["cag_wa"])}</a>
 </div>
 </div>
-<div class="mc-kunye"><h3>Künye</h3>{kunye_html}</div>
+<div class="mc-kunye"><h3>{h(M["kunye"])}</h3>{kunye_html}</div>
 </div>
 </div>
 </section>
