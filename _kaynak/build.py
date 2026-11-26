@@ -327,7 +327,7 @@ def ana_sayfa():
 <a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="giris">{svg("tel")}Hemen ara</a>
 <a class="mc-dugme mc-dugme--wa" href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="giris">{svg("wa")}WhatsApp</a>
 </div>
-<ul class="mc-rozetler"><li>{svg("kapi")}Ev ve araç kapısı açma</li><li>{svg("kimlik")}Kimlik teyidiyle güvenli açma</li><li>{svg("ucret")}Ücret işe başlamadan</li></ul>
+<ul class="mc-rozetler"><li>{svg("kapi")}Ev ve araç kapısı açma</li><li>{svg("kimlik")}Kimlik teyidiyle güvenli açma</li></ul>
 </div>
 <div class="mc-giris__foto">
 {hero_foto}
