@@ -178,6 +178,7 @@ def ust_bilgi(baslik, aciklama, yol, robots, ek=""):
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{KOK}{yol}">
 <meta name="theme-color" content="#082a20">
+{('<meta name="google-site-verification" content="' + I.GSC_DOGRULAMA + '">') if getattr(I, "GSC_DOGRULAMA", "") else ""}
 <meta property="og:locale" content="tr_TR">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{h(I.FIRMA)}">

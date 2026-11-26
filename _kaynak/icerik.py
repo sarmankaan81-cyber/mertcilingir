@@ -21,6 +21,7 @@ ADS = ""   # doğrudan gtag kapalı: Ads etiketi GTM içinde (AW-18597592905), �
 # Dönüşüm etiketleri Ads'te dönüşüm işlemi açılınca "AW-…/xxxx" biçiminde buraya yazılır; boşken yalnız olay gönderilir
 ADS_ARAMA = ""
 ADS_WHATSAPP = ""
+GSC_DOGRULAMA = "e9VIEzvsFpM7yAsNVdWsOZIykLfWB_5tZXU0zTvfdqU"   # Search Console (muhammeturgun045) meta doğrulama
 ANTICLICK = """<script src="https://anticlick.com.tr/anticlick.js"
   data-key="cf_live_922acd0e2459cc14e54014c40a155b67a320"
   data-campaign="yaz-kampanyasi"
