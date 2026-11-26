@@ -424,7 +424,7 @@ def ana_sayfa():
 </section>
 
 </main>
-{GIZLI}''' + kapanis()
+''' + kapanis()
 
 
 # ---------- alt sayfalar ----------
@@ -557,12 +557,10 @@ def main():
     yaz("404.html", bulunamadi())
     yaz("llms.txt", llms())
     yaz("llms-full.txt", llms(True))
-    yaz("k/index.html", '<!DOCTYPE html><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><title>Kapı</title>'
-        '<script>try{localStorage.setItem("mc_supheli","evet")}catch(_){}</script><p>Bulunamadı.</p>\n')
     yaz("simge.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#e0b13a"/>'
         '<circle cx="12" cy="19.5" r="4.6" fill="none" stroke="#082a20" stroke-width="2.6"/><path d="M15.3 16.2 24 7.5M21.3 10.2l2.6 2.6M18.9 12.6l1.8 1.8" fill="none" stroke="#082a20" stroke-width="2.6" stroke-linecap="round"/></svg>\n')
-    yaz("robots.txt", "User-agent: *\nAllow: /\nDisallow: /k/\n\n" + "\n".join(f"User-agent: {b}" for b in BOTLAR)
-        + "\nAllow: /\nDisallow: /k/\n\nSitemap: " + KOK + "sitemap.xml\n")
+    yaz("robots.txt", "User-agent: *\nAllow: /\n\n" + "\n".join(f"User-agent: {b}" for b in BOTLAR)
+        + "\nAllow: /\n\nSitemap: " + KOK + "sitemap.xml\n")
     yaz("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{KOK}{y}</loc></url>\n" for y in ["", *[y for y, _ in SAYFALAR]]) + "</urlset>\n")
     yaz("CNAME", ALAN_ADI + "\n")
