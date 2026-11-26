@@ -189,6 +189,7 @@ p{margin:0 0 1em}
   .mc-gezinti{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--c-zemin);border-bottom:1px solid var(--c-cizgi);padding:8px 22px 20px}
   .mc-gezinti.mc-acik{display:flex}.mc-gezinti a{padding:14px 0;border-bottom:1px solid var(--c-cizgi)}.mc-gezinti .mc-dugme{margin-top:14px;justify-content:center;border:0}
   .mc-mobil{display:flex}.mc-alt__dip{padding-bottom:110px}
+  .mc-giris .mc-giris__dugmeler{display:none}
 }
 @media (max-width:620px){
   body{font-size:16px}.mc-bolum{padding:70px 0}.mc-giris__izgara{padding-block:40px 64px;gap:40px}
