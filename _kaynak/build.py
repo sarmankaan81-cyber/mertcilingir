@@ -194,6 +194,7 @@ def ust_bilgi(baslik, aciklama, yol, robots, ek=""):
 {stil}
 </style>
 {etiket}
+{getattr(I, 'ANTICLICK', '')}
 {ek}
 </head>
 <body>

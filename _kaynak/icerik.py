@@ -16,11 +16,17 @@ UNVAN = ""          # resmi ticari unvan (varsa)
 ADRES = ""          # açık adres (varsa)
 SAAT = "7/24 hizmet"     # kullanıcı onayı 2026-11-26
 EPOSTA = ""
-GTM = ""
-ADS = "AW-18597592905"   # Google Ads etiketi (gtag.js) — 2026-11-26
+GTM = "GTM-5PMNHWKR"   # Muhammet Ürgün hesabı; GA4 G-M1MMTDK5KX + Ads AW-18597592905 + dönüşümler GTM içinde
+ADS = ""   # doğrudan gtag kapalı: Ads etiketi GTM içinde (AW-18597592905), çift sayım olmasın
 # Dönüşüm etiketleri Ads'te dönüşüm işlemi açılınca "AW-…/xxxx" biçiminde buraya yazılır; boşken yalnız olay gönderilir
 ADS_ARAMA = ""
 ADS_WHATSAPP = ""
+ANTICLICK = """<script src="https://anticlick.com.tr/anticlick.js"
+  data-key="cf_live_922acd0e2459cc14e54014c40a155b67a320"
+  data-campaign="yaz-kampanyasi"
+  data-protect-forms="true"
+  data-protect-gtag="true"
+  async></script>"""   # kullanıcının AntiClick kodu (2026-11-26)
 # -----------------------------------------
 
 SLOGAN = "En yakın çilingir"
