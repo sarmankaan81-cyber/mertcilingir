@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hizmet Koşulları — Mert Çilingir</title>
+<meta name="description" content="Ücret, onay, kimlik teyidi ve kilit değişimi koşulları.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mertcilingir.com/hizmet-kosullari.html">
+<meta name="theme-color" content="#082a20">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mert Çilingir">
+<meta property="og:url" content="https://mertcilingir.com/hizmet-kosullari.html">
+<meta property="og:title" content="Hizmet Koşulları — Mert Çilingir">
+<meta property="og:description" content="Ücret, onay, kimlik teyidi ve kilit değişimi koşulları.">
+<meta property="og:image" content="https://mertcilingir.com/foto/og-kapak.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta property="og:image:alt" content="Mert Çilingir — En yakın çilingir">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="simge.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Sora:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+<style>
+/* Mert Çilingir — stil */
+:root{
+  --c-koyu:#0c3b2e;--c-koyu-2:#11503e;--c-koyu-3:#082a20;--c-vurgu:#e0b13a;--c-vurgu-2:#c99a22;
+  --c-zemin:#fbfaf6;--c-krem:#f3efe4;--c-metin:#16231e;--c-gri:#56655e;--c-cizgi:#e4e1d6;--c-yesil-acik:#e6f0ea;--c-wa:#1faa59;
+  --yaz:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--bas:'Sora','Manrope',system-ui,sans-serif;
+  --yuvarlak:22px;--golge:0 22px 48px -30px rgba(8,42,32,.55)
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--yaz);font-size:16.5px;line-height:1.7;color:var(--metin,var(--c-metin));background:var(--c-zemin)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--bas);font-weight:700;line-height:1.12;margin:0 0 .55em;letter-spacing:-.025em}
+h1{font-size:clamp(2.15rem,5.2vw,3.7rem)}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem)}
+h3{font-size:1.12rem;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.mc-sar{max-width:1200px;margin:0 auto;padding:0 22px}
+.mc-sar--dar{max-width:820px}
+:focus-visible{outline:3px dashed var(--c-vurgu);outline-offset:4px}
+
+/* üst çubuk */
+.mc-tepe{position:sticky;top:0;z-index:60;background:rgba(251,250,246,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--c-cizgi)}
+.mc-tepe__ic{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.mc-marka{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
+.mc-marka__ikon{width:46px;height:46px;border-radius:50%;background:var(--c-vurgu);color:var(--c-koyu);display:grid;place-items:center;flex:none}
+.mc-marka__ikon svg{width:24px;height:24px}
+.mc-marka__yazi{font-family:var(--bas);font-weight:800;font-size:1.32rem;color:var(--c-koyu);letter-spacing:-.03em;line-height:1}
+.mc-marka__yazi small{display:block;font:600 .68rem/1.4 var(--yaz);letter-spacing:.16em;text-transform:uppercase;color:var(--c-gri);margin-top:3px}
+.mc-marka--ters .mc-marka__yazi{color:#fff}.mc-marka--ters .mc-marka__yazi small{color:#9fc0b1}
+.mc-gezinti{display:flex;align-items:center;gap:26px}
+.mc-gezinti a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--c-metin)}
+.mc-gezinti a:not(.mc-dugme):hover{color:var(--c-koyu-2);text-decoration:underline;text-decoration-color:var(--c-vurgu);text-decoration-thickness:3px;text-underline-offset:6px}
+.mc-tepe__tel{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--bas);font-weight:700;color:var(--c-koyu);white-space:nowrap}
+.mc-tepe__tel span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--c-koyu);color:var(--c-vurgu)}
+.mc-tepe__tel svg{width:19px;height:19px}
+.mc-tepe__tel small{display:block;font:600 .68rem var(--yaz);letter-spacing:.12em;text-transform:uppercase;color:var(--c-gri)}
+.mc-hamburger{display:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--c-koyu);color:#fff;cursor:pointer}
+.mc-hamburger svg{width:22px;height:22px;margin:auto}
+
+/* düğmeler */
+.mc-dugme{display:inline-flex;align-items:center;gap:11px;white-space:nowrap;padding:15px 26px;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;border:2px solid transparent;transition:transform .18s ease,box-shadow .18s ease}
+.mc-dugme svg{width:20px;height:20px}
+.mc-dugme:hover{transform:translateY(-2px);box-shadow:0 12px 24px -14px rgba(0,0,0,.5)}
+.mc-dugme--altin{background:var(--c-vurgu);color:var(--c-koyu-3)}
+.mc-dugme--wa{background:var(--c-wa);color:#fff}
+.mc-dugme--hat{border-color:currentColor;color:var(--c-koyu);background:transparent}
+.mc-dugme--ters{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.mc-ust-baslik{display:inline-flex;align-items:center;gap:8px;font:700 .78rem var(--yaz);letter-spacing:.14em;text-transform:uppercase;color:var(--c-koyu-2);background:var(--c-yesil-acik);padding:7px 14px;border-radius:999px;margin-bottom:18px}
+.mc-ust-baslik::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c-vurgu)}
+.mc-ust-baslik--ters{background:rgba(255,255,255,.1);color:#f3e3b5}
+
+/* 1 · hero */
+.mc-giris{position:relative;background:var(--c-koyu);color:#e3eee8;overflow:hidden}
+.mc-giris::after{content:"";position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;border:70px solid rgba(224,177,58,.08)}
+.mc-giris__izgara{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-block:70px 80px}
+.mc-giris h1{color:#fff}.mc-giris h1 em{font-style:normal;color:var(--c-vurgu)}
+.mc-giris__ozet{font-size:1.12rem;color:#c3d8ce;max-width:33em;margin-bottom:26px}
+.mc-giris__dugmeler{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:30px}
+.mc-rozetler{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.mc-rozetler li{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;color:#e3eee8;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:8px 14px;border-radius:12px}
+.mc-rozetler svg{width:17px;height:17px;color:var(--c-vurgu)}
+.mc-giris__foto{position:relative}
+.mc-giris__foto>img,.mc-giris__foto>.mc-bos{width:100%;height:auto;aspect-ratio:5/4.6;object-fit:cover;border-radius:28px 28px 28px 120px;box-shadow:0 40px 70px -40px rgba(0,0,0,.8)}
+.mc-saat{position:absolute;left:-26px;top:34px;background:var(--c-vurgu);color:var(--c-koyu-3);border-radius:20px;padding:16px 20px;font-family:var(--bas);box-shadow:var(--golge)}
+.mc-saat b{display:block;font-size:2rem;line-height:1}.mc-saat span{font-size:.82rem;font-weight:700}
+.mc-usta{position:absolute;right:18px;bottom:-22px;display:flex;align-items:center;gap:12px;background:#fff;color:var(--c-metin);border-radius:18px;padding:12px 18px 12px 12px;box-shadow:var(--golge);text-decoration:none}
+.mc-usta__ikon{width:44px;height:44px;border-radius:50%;background:var(--c-koyu);color:var(--c-vurgu);display:grid;place-items:center}.mc-usta__ikon svg{width:21px;height:21px}
+.mc-usta small{display:block;font-size:.75rem;color:var(--c-gri);font-weight:600}.mc-usta b{font-family:var(--bas);font-size:1.15rem}
+.mc-bos{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:repeating-linear-gradient(45deg,#e8efe9 0 14px,#dfe9e2 14px 28px);color:var(--c-koyu-2);font-weight:700;text-align:center;padding:20px}
+.mc-bos svg{width:52px;height:52px}
+.mc-giris .mc-bos{background:repeating-linear-gradient(45deg,#164b3b 0 14px,#124234 14px 28px);color:#9fc0b1}
+
+/* bölüm iskeleti */
+.mc-bolum{padding:100px 0}
+.mc-bolum--krem{background:var(--c-krem)}
+.mc-bolum--koyu{background:var(--c-koyu-3);color:#cfe0d7}.mc-bolum--koyu h2,.mc-bolum--koyu h3{color:#fff}
+.mc-baslik{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:46px}
+.mc-baslik h2{color:var(--c-koyu);max-width:15em;margin:0}
+.mc-baslik p{max-width:30em;color:var(--c-gri);margin:0}
+.mc-bolum--koyu .mc-baslik p{color:#9fc0b1}.mc-bolum--koyu .mc-baslik h2{color:#fff}
+
+/* 2 · hizmetler */
+.mc-hizmet-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.mc-hizmet{position:relative;background:#fff;border-radius:var(--yuvarlak);padding:12px 12px 26px;border:1px solid var(--c-cizgi);transition:border-color .2s,transform .2s}
+.mc-hizmet:hover{border-color:var(--c-vurgu);transform:translateY(-4px)}
+.mc-hizmet__foto{border-radius:16px;overflow:hidden;aspect-ratio:16/10;margin-bottom:22px}
+.mc-hizmet__foto img,.mc-hizmet__foto .mc-bos{width:100%;height:100%;object-fit:cover}
+.mc-hizmet__no{position:absolute;right:26px;top:24px;font:800 .8rem var(--bas);color:var(--c-koyu);background:var(--c-vurgu);border-radius:999px;padding:5px 11px}
+.mc-hizmet__govde{padding:0 14px}
+.mc-hizmet h3{display:flex;align-items:center;gap:10px;color:var(--c-koyu)}
+.mc-hizmet h3 svg{width:24px;height:24px;color:var(--c-vurgu-2);flex:none}
+.mc-hizmet p{font-size:.95rem;color:var(--c-gri);margin-bottom:14px}
+.mc-hizmet a{font-weight:800;font-size:.92rem;color:var(--c-koyu-2);text-decoration:none;border-bottom:2px solid var(--c-vurgu);padding-bottom:2px}
+
+/* 3 · güvenli açma */
+.mc-guven{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.mc-guven h2{color:var(--c-koyu)}
+.mc-guven__giris{color:var(--c-gri);font-size:1.05rem}
+.mc-guven__liste{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.mc-kural{background:#fff;border-radius:18px;padding:20px;border:1px solid var(--c-cizgi)}
+.mc-kural__ikon{width:44px;height:44px;border-radius:14px;background:var(--c-yesil-acik);color:var(--c-koyu-2);display:grid;place-items:center;margin-bottom:12px}
+.mc-kural__ikon svg{width:22px;height:22px}
+.mc-kural h3{font-size:1.02rem;color:var(--c-koyu);margin-bottom:6px}.mc-kural p{font-size:.9rem;color:var(--c-gri);margin:0}
+.mc-guven__foto{position:relative}
+.mc-guven__foto>img,.mc-guven__foto>.mc-bos{width:100%;height:auto;aspect-ratio:4/4.4;object-fit:cover;border-radius:120px 28px 28px 28px}
+.mc-guven__not{position:absolute;right:-14px;bottom:30px;max-width:250px;background:var(--c-koyu);color:#d6e6dd;border-radius:18px;padding:18px;font-size:.88rem;box-shadow:var(--golge);border-left:5px solid var(--c-vurgu)}
+.mc-guven__not b{display:block;color:#fff;font-family:var(--bas);font-size:1rem;margin-bottom:3px}
+
+/* 4 · süreç */
+.mc-surec{display:grid;grid-template-columns:1.1fr .9fr;gap:60px}
+.mc-adimlar{list-style:none;margin:0;padding:0;counter-reset:adim}
+.mc-adimlar li{position:relative;padding:0 0 34px 76px;counter-increment:adim}
+.mc-adimlar li::before{content:counter(adim,decimal-leading-zero);position:absolute;left:0;top:-4px;width:54px;height:54px;border-radius:16px;background:var(--c-vurgu);color:var(--c-koyu-3);font:800 1.15rem var(--bas);display:grid;place-items:center}
+.mc-adimlar li::after{content:"";position:absolute;left:26px;top:58px;bottom:6px;width:2px;background:rgba(224,177,58,.35)}
+.mc-adimlar li:last-child{padding-bottom:0}.mc-adimlar li:last-child::after{display:none}
+.mc-adimlar h3{margin-bottom:4px}.mc-adimlar p{margin:0;color:#a9c6b8}
+.mc-ilkeler{display:grid;gap:14px;align-content:start}
+.mc-ilke{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.05)}
+.mc-ilke svg{width:40px;height:40px;padding:9px;border-radius:50%;background:var(--c-vurgu);color:var(--c-koyu-3)}
+.mc-ilke h3{font-size:1rem;margin-bottom:3px}.mc-ilke p{margin:0;font-size:.9rem;color:#a9c6b8}
+
+/* 5 · bölgeler */
+.mc-bolge-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mc-bolge{border-radius:var(--yuvarlak);overflow:hidden;background:#fff;border:1px solid var(--c-cizgi);display:flex;flex-direction:column}
+.mc-bolge__ust{background:var(--c-koyu);color:#fff;padding:22px 24px;position:relative}
+.mc-bolge__ust::after{content:"";position:absolute;right:20px;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(224,177,58,.18)}
+.mc-bolge__ust h3{margin:0;font-size:1.35rem}.mc-bolge__ust span{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c-vurgu);font-weight:700}
+.mc-bolge__ic{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.mc-bolge__ic p{color:var(--c-gri);font-size:.94rem}
+.mc-semtler{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;padding:0;margin:0 0 22px;flex:1;align-content:flex-start}
+.mc-semtler li{font-size:.9rem;font-weight:600;color:var(--c-koyu-2);display:flex;align-items:center;gap:6px}
+.mc-semtler li::before{content:"";width:6px;height:6px;border-radius:2px;background:var(--c-vurgu);transform:rotate(45deg)}
+.mc-bolge .mc-dugme{justify-content:center;padding:13px 18px}
+
+/* 6 · SSS */
+.mc-sss h2{text-align:center;color:var(--c-koyu)}
+.mc-sss__alt{text-align:center;color:var(--c-gri);margin-bottom:36px}
+.mc-soru{border-bottom:1px solid var(--c-cizgi)}
+.mc-soru summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 2px;font:700 1.06rem var(--bas);color:var(--c-koyu)}
+.mc-soru summary::-webkit-details-marker{display:none}
+.mc-soru summary i{flex:none;width:34px;height:34px;border-radius:50%;border:2px solid var(--c-vurgu);position:relative}
+.mc-soru summary i::before,.mc-soru summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--c-koyu);transform:translate(-50%,-50%)}
+.mc-soru summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .2s}
+.mc-soru[open] summary i{background:var(--c-vurgu)}.mc-soru[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+.mc-soru p{color:var(--c-gri);padding:0 50px 20px 2px;margin:0}
+.mc-dikkat{margin-top:34px;padding:18px 22px;border-radius:16px;background:#fff6df;color:#5e4506;font-size:.94rem;border:1px dashed #e4c66d}
+
+/* 7 · iletişim */
+.mc-cagri{background:var(--c-vurgu);border-radius:32px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;color:var(--c-koyu-3)}
+.mc-cagri h2{margin-bottom:10px}
+.mc-cagri__tel{display:inline-block;font:800 clamp(2rem,4.6vw,3.2rem)/1 var(--bas);color:var(--c-koyu-3);text-decoration:none;letter-spacing:-.03em;margin:8px 0 22px}
+.mc-cagri .mc-dugme--hat{color:var(--c-koyu-3)}
+.mc-kunye{background:var(--c-koyu-3);color:#d6e6dd;border-radius:24px;padding:28px}
+.mc-kunye h3{color:#fff;margin-bottom:14px}
+.mc-kunye div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:.93rem}
+.mc-kunye div:last-child{border:0}.mc-kunye span{color:#8fb2a2}.mc-kunye b{text-align:right;font-weight:600}
+.mc-kunye a{color:var(--c-vurgu);text-decoration:none}
+
+/* alt bilgi */
+.mc-alt{background:var(--c-koyu);color:#a9c6b8;padding:70px 0 0;font-size:.93rem}
+.mc-alt__izgara{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;padding-bottom:40px}
+.mc-alt h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.mc-alt ul{list-style:none;margin:0;padding:0}.mc-alt li{margin:7px 0}
+.mc-alt a{color:#dce9e2;text-decoration:none}.mc-alt a:hover{color:var(--c-vurgu)}
+.mc-alt__tel{display:inline-flex;align-items:center;gap:10px;margin-top:8px;font:800 1.3rem var(--bas);color:var(--c-vurgu)!important}
+.mc-alt__tel svg{width:20px;height:20px}
+.mc-alt__dip{border-top:1px solid rgba(255,255,255,.1);padding:22px 0 28px;font-size:.82rem;color:#7fa293;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* mobil alt çubuk */
+.mc-mobil{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:70;display:none;gap:8px;padding:8px;border-radius:999px;background:var(--c-koyu-3);box-shadow:0 18px 40px -12px rgba(0,0,0,.55)}
+.mc-mobil .mc-dugme{flex:1;justify-content:center;padding:13px 10px}
+
+/* alt sayfalar */
+.mc-yazi{background:#fff;border-radius:var(--yuvarlak);border:1px solid var(--c-cizgi);padding:40px clamp(20px,4vw,48px);margin:46px auto 80px}
+.mc-yazi h1{font-size:clamp(1.8rem,4vw,2.4rem);color:var(--c-koyu)}.mc-yazi h2{font-size:1.25rem;margin-top:1.7em;color:var(--c-koyu)}
+.mc-yazi p,.mc-yazi li{color:var(--c-gri)}
+
+@media (max-width:1100px){.mc-gezinti{gap:16px}.mc-tepe__tel small{display:none}}
+@media (max-width:1000px){
+  .mc-giris__izgara,.mc-guven,.mc-surec,.mc-cagri{grid-template-columns:1fr}
+  .mc-giris__foto{max-width:560px}.mc-guven__foto{max-width:520px;order:-1}
+  .mc-hizmet-izgara,.mc-bolge-izgara{grid-template-columns:1fr 1fr}
+  .mc-alt__izgara{grid-template-columns:1fr 1fr}
+  .mc-baslik{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:860px){
+  .mc-hamburger{display:block}.mc-tepe__tel{display:none}
+  .mc-gezinti{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--c-zemin);border-bottom:1px solid var(--c-cizgi);padding:8px 22px 20px}
+  .mc-gezinti.mc-acik{display:flex}.mc-gezinti a{padding:14px 0;border-bottom:1px solid var(--c-cizgi)}.mc-gezinti .mc-dugme{margin-top:14px;justify-content:center;border:0}
+  .mc-mobil{display:flex}.mc-alt__dip{padding-bottom:110px}
+}
+@media (max-width:620px){
+  body{font-size:16px}.mc-bolum{padding:70px 0}.mc-giris__izgara{padding-block:40px 64px;gap:40px}
+  .mc-hizmet-izgara,.mc-bolge-izgara,.mc-guven__liste,.mc-alt__izgara{grid-template-columns:1fr}
+  .mc-saat{left:12px;top:12px;padding:12px 16px}.mc-saat b{font-size:1.5rem}
+  .mc-guven__not{right:10px;left:10px;max-width:none;bottom:-20px}
+  .mc-cagri{padding:32px 22px;border-radius:24px}.mc-giris__dugmeler .mc-dugme{flex:1;justify-content:center}
+  .mc-soru p{padding-right:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+</style>
+
+
+</head>
+<body>
+<header class="mc-tepe">
+<div class="mc-sar mc-tepe__ic">
+<a class="mc-marka" href="index.html" aria-label="Mert Çilingir ana sayfa"><span class="mc-marka__ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 11a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zM10.7 12.3l9.8-9.8M17 6l3 3M14.5 8.5l2 2"/></svg></span><span class="mc-marka__yazi">Mert Çilingir<small>En yakın çilingir · 7/24</small></span></a>
+<nav class="mc-gezinti" id="mc-gezinti" aria-label="Site menüsü">
+<a href="index.html#hizmetler">Hizmetler</a>
+<a href="index.html#guvenli-acma">Güvenli açma</a>
+<a href="index.html#nasil">Nasıl çalışır</a>
+<a href="index.html#bolgeler">Bölgeler</a>
+<a href="index.html#sorular">Sorular</a>
+<a class="mc-dugme mc-dugme--altin" href="tel:+905542021090" data-olcum="arama_tiklama" data-yer="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ara</a>
+</nav>
+<a class="mc-tepe__tel" href="tel:+905542021090" data-olcum="arama_tiklama" data-yer="tepe"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>7/24 usta hattı</small>0554 202 10 90</div></a>
+<button class="mc-hamburger" type="button" aria-controls="mc-gezinti" aria-expanded="false" aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</header>
+<main class="mc-sar mc-sar--dar">
+<article class="mc-yazi">
+<h1>Hizmet Koşulları</h1>
+
+<p>Bu koşullar Mert Çilingir tarafından verilen çilingir hizmetleri için geçerlidir.</p>
+<h2>Sahiplik teyidi</h2><p>Ev ve işyeri kapıları kimlik ve adres, araç kapıları ruhsat ve kimlik teyidiyle açılır. Sahipliği veya oturma hakkı doğrulanamayan kapı ve araç açılmaz.</p>
+<h2>Ücret ve onay</h2><p>Yaklaşık ücret telefonda, kesin ücret yerinde ve işe başlamadan söylenir. <b>Onayınız olmadan işlem yapılmaz.</b></p>
+<h2>Ücreti belirleyenler</h2><ul><li>Kapı ve kilit tipi (ahşap kapı, çelik kapı, barel, çok noktalı kilit)</li><li>Araç kapısı açmada aracın marka ve modeli</li><li>Değişecek kilit veya barel varsa seçtiğiniz ürün</li><li>Saat ve adresin uzaklığı (fark varsa önceden söylenir)</li></ul>
+<p>İş bittikten sonra önceden söylenmeyen bir ücret istenmez. İşi onaylamazsanız ve usta adrese gelmişse, varsa uygulanacak yol ücreti de aramada önceden bildirilir.</p>
+<h2>Açma yöntemi</h2><p>Önce kilidi bozmadan açma denenir. Kilit tipine göre bu mümkün değilse barel veya kilit değişimi gerekeceği önceden söylenir.</p>
+<h2>Kilit ve barel</h2><p>Kullanılacak kilit veya barelin seçenekleri ve fiyat farkları anlatılır; seçim size aittir. Çıkan eski parça isterseniz size bırakılır.</p>
+<h2>Kişisel veriler</h2><p>Verileriniz <a href="gizlilik.html">Gizlilik ve KVKK Aydınlatma Metni</a> kapsamında işlenir.</p>
+<p><a class="mc-dugme mc-dugme--hat" href="index.html">Ana sayfaya dön</a></p>
+</article>
+</main>
+<footer class="mc-alt">
+<div class="mc-sar">
+<div class="mc-alt__izgara">
+<div><a class="mc-marka mc-marka--ters" href="index.html" aria-label="Mert Çilingir ana sayfa"><span class="mc-marka__ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 11a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zM10.7 12.3l9.8-9.8M17 6l3 3M14.5 8.5l2 2"/></svg></span><span class="mc-marka__yazi">Mert Çilingir<small>En yakın çilingir · 7/24</small></span></a>
+<p style="margin-top:16px">En yakın çilingir: ev ve araç kapısı açma, kilit ve barel değişimi, çelik kapı kilidi ve anahtar kopyalama. Usta Muhammet Ürgün.</p>
+<a class="mc-alt__tel" href="tel:+905542021090" data-olcum="arama_tiklama" data-yer="dip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>0554 202 10 90</a></div>
+<div><h4>Hizmetler</h4><ul><li><a href="index.html#hizmetler">Ev Kapısı Açma</a></li><li><a href="index.html#hizmetler">Araç Kapısı Açma</a></li><li><a href="index.html#hizmetler">Kilit ve Barel Değişimi</a></li><li><a href="index.html#hizmetler">Çelik Kapı Kilidi</a></li><li><a href="index.html#hizmetler">Anahtar Kopyalama</a></li><li><a href="index.html#hizmetler">Kasa ve İşyeri Kilitleri</a></li></ul></div>
+<div><h4>Bölgeler</h4><ul><li><a href="index.html#bolge-menderes">Menderes çilingir</a></li><li><a href="index.html#bolge-gaziemir">Gaziemir çilingir</a></li><li><a href="index.html#bolge-torbali">Torbalı çilingir</a></li></ul><h4 style="margin-top:22px">Bize ulaşın</h4><ul><li><a href="https://wa.me/905542021090?text=Merhaba%2C%20%C3%A7ilingir%20hizmeti%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="dip">WhatsApp'tan yazın</a></li><li>7/24 hizmet</li></ul></div>
+<div><h4>Bilgi</h4><ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="iletisim.html">İletişim</a></li><li><a href="hizmet-kosullari.html">Hizmet koşulları</a></li><li><a href="gizlilik.html">Gizlilik ve KVKK</a></li><li><a href="cerez-politikasi.html">Çerez politikası</a></li></ul></div>
+</div>
+<div class="mc-alt__dip"><span>© <span data-yil>2026</span> Mert Çilingir</span><span>Kapı ve araç açma kimlik ve sahiplik teyidiyle yapılır.</span></div>
+</div>
+</footer>
+<div class="mc-mobil"><a class="mc-dugme mc-dugme--altin" href="tel:+905542021090" data-olcum="arama_tiklama" data-yer="mobil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Hemen ara</a><a class="mc-dugme mc-dugme--wa" href="https://wa.me/905542021090?text=Merhaba%2C%20%C3%A7ilingir%20hizmeti%20i%C3%A7in%20yaz%C4%B1yorum." target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="mobil"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>WhatsApp</a></div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const dugme = document.querySelector('.mc-hamburger');
+  const liste = document.getElementById('mc-gezinti');
+  const kapat = () => { liste.classList.remove('mc-acik'); dugme.setAttribute('aria-expanded', 'false'); };
+  if (dugme && liste) {
+    dugme.addEventListener('click', () => dugme.setAttribute('aria-expanded', String(liste.classList.toggle('mc-acik'))));
+    liste.addEventListener('click', (olay) => { if (olay.target.closest('a')) kapat(); });
+  }
+  const yil = document.querySelector('[data-yil]');
+  if (yil) yil.textContent = new Date().getFullYear();
+});
+
+// Şüpheli cihaz işareti: görünmeyen bağlantıya dokunan cihazın tıklamaları ölçüme gönderilmez.
+const supheli = () => { try { return localStorage.getItem('mc_supheli') === 'evet'; } catch (_) { return false; } };
+window.mcIsaretle = (olay) => {
+  olay.preventDefault();
+  try { localStorage.setItem('mc_supheli', 'evet'); } catch (_) {}
+  (window.dataLayer = window.dataLayer || []).push({ event: 'supheli_tiklama' });
+  return false;
+};
+
+// Ölçüm: yalnız data-olcum taşıyan gerçek arama ve WhatsApp bağlantıları.
+// GTM'de "Özel etkinlik" tetikleyicisi: arama_tiklama, whatsapp_tiklama (tel:/wa.me bağlantı tetikleyicisi kullanmayın).
+document.addEventListener('click', (olay) => {
+  const bag = olay.target.closest && olay.target.closest('[data-olcum]');
+  if (!bag) return;
+  if (!supheli()) {
+    (window.dataLayer = window.dataLayer || []).push({ event: bag.dataset.olcum, yer: bag.dataset.yer || '' });
+  }
+  if (typeof window.mcEtiketYukle === 'function') window.mcEtiketYukle();
+}, true);
+</script>
+</body>
+</html>
