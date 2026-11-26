@@ -322,7 +322,7 @@ def ana_sayfa():
 <div>
 <span class="mc-ust-baslik mc-ust-baslik--ters">{h(I.SLOGAN)} · 7/24</span>
 <h1 id="baslik">Kapıda mı kaldınız? <em>En yakın çilingir</em> bir telefon uzağınızda</h1>
-<p class="mc-giris__ozet">Ev, işyeri ve araç kapısı açma, kilit ve barel değişimi. Ücreti işe başlamadan söyleriz; kapınızı kilide en az zarar verecek yöntemle açarız.</p>
+<p class="mc-giris__ozet">Ev, işyeri ve araç kapısı açma; kilit, barel ve çelik kapı kilidi değişimi. Gece, hafta sonu ve bayramda arayın, kapınızı kilide zarar vermemeye özen göstererek açalım.</p>
 <div class="mc-giris__dugmeler">
 <a class="mc-dugme mc-dugme--altin" href="{TEL_LINK}" data-olcum="arama_tiklama" data-yer="giris">{svg("tel")}Hemen ara</a>
 <a class="mc-dugme mc-dugme--wa" href="{wa_link()}" target="_blank" rel="noopener" data-olcum="whatsapp_tiklama" data-yer="giris">{svg("wa")}WhatsApp</a>
