@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18597592905"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18597592905');
+  window.mcDonusum = {"arama_tiklama": "", "whatsapp_tiklama": ""};
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik ve KVKK Aydınlatma Metni — Mert Çilingir</title>
@@ -303,6 +313,12 @@ document.addEventListener('click', (olay) => {
   if (!bag) return;
   if (!supheli()) {
     (window.dataLayer = window.dataLayer || []).push({ event: bag.dataset.olcum, yer: bag.dataset.yer || '' });
+    // Google Ads: dönüşüm etiketi tanımlıysa dönüşüm, değilse olay olarak gönderilir
+    if (typeof window.gtag === 'function') {
+      const hedef = (window.mcDonusum || {})[bag.dataset.olcum];
+      if (hedef) window.gtag('event', 'conversion', { send_to: hedef });
+      else window.gtag('event', bag.dataset.olcum, { yer: bag.dataset.yer || '' });
+    }
   }
   if (typeof window.mcEtiketYukle === 'function') window.mcEtiketYukle();
 }, true);

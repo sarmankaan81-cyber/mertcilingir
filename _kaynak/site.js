@@ -26,6 +26,12 @@ document.addEventListener('click', (olay) => {
   if (!bag) return;
   if (!supheli()) {
     (window.dataLayer = window.dataLayer || []).push({ event: bag.dataset.olcum, yer: bag.dataset.yer || '' });
+    // Google Ads: dönüşüm etiketi tanımlıysa dönüşüm, değilse olay olarak gönderilir
+    if (typeof window.gtag === 'function') {
+      const hedef = (window.mcDonusum || {})[bag.dataset.olcum];
+      if (hedef) window.gtag('event', 'conversion', { send_to: hedef });
+      else window.gtag('event', bag.dataset.olcum, { yer: bag.dataset.yer || '' });
+    }
   }
   if (typeof window.mcEtiketYukle === 'function') window.mcEtiketYukle();
 }, true);

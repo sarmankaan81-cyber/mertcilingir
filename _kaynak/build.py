@@ -151,6 +151,12 @@ def bos(ikon, yazi):
 # ---------- ortak parçalar ----------
 def ust_bilgi(baslik, aciklama, yol, robots, ek=""):
     etiket = ""
+    ads = ""
+    if I.ADS:  # Google'ın verdiği gtag.js kodu, head'in en üstünde
+        donusum = json.dumps({"arama_tiklama": I.ADS_ARAMA, "whatsapp_tiklama": I.ADS_WHATSAPP})
+        ads = (f'<!-- Google tag (gtag.js) -->\n<script async src="https://www.googletagmanager.com/gtag/js?id={I.ADS}"></script>\n'
+               "<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n\n"
+               f"  gtag('config', '{I.ADS}');\n  window.mcDonusum = {donusum};\n</script>\n")
     if I.GTM:
         etiket = ("<script>window.dataLayer=window.dataLayer||[];(function(){var yuklendi=false;window.mcEtiketYukle=function(){if(yuklendi)return;yuklendi=true;"
                   "dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=document.createElement('script');s.async=true;"
@@ -165,7 +171,7 @@ def ust_bilgi(baslik, aciklama, yol, robots, ek=""):
     return f'''<!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
+{ads}<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{h(baslik)}</title>
 <meta name="description" content="{h(aciklama)}">

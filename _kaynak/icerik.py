@@ -17,6 +17,10 @@ ADRES = ""          # açık adres (varsa)
 SAAT = "7/24 hizmet"     # kullanıcı onayı 2026-11-26
 EPOSTA = ""
 GTM = ""
+ADS = "AW-18597592905"   # Google Ads etiketi (gtag.js) — 2026-11-26
+# Dönüşüm etiketleri Ads'te dönüşüm işlemi açılınca "AW-…/xxxx" biçiminde buraya yazılır; boşken yalnız olay gönderilir
+ADS_ARAMA = ""
+ADS_WHATSAPP = ""
 # -----------------------------------------
 
 SLOGAN = "En yakın çilingir"
