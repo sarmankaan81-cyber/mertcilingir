@@ -14,6 +14,15 @@ SITE = os.path.dirname(KAYNAK)
 sys.path.insert(0, KAYNAK)
 import icerik as I  # noqa: E402
 
+# Yedek alan adı modu: MC_ALAN=https://mertcilingir.org MC_CIKTI=<klasör>
+# Aynı içerik başka alan adında; arama motoruna asıl site (I.ALAN) bildirilir, yedek noindex olur.
+ASIL = I.ALAN.rstrip("/") + "/"
+YEDEK = bool(os.environ.get("MC_ALAN"))
+if YEDEK:
+    I.ALAN = os.environ["MC_ALAN"]
+    I.GSC_DOGRULAMA = ""
+    SITE = os.environ.get("MC_CIKTI") or SITE
+
 
 def rakamlar(s):
     return "".join(ch for ch in s if ch.isdigit())
@@ -176,7 +185,7 @@ def ust_bilgi(baslik, aciklama, yol, robots, ek=""):
 <title>{h(baslik)}</title>
 <meta name="description" content="{h(aciklama)}">
 <meta name="robots" content="{robots}">
-<link rel="canonical" href="{KOK}{yol}">
+<link rel="canonical" href="{ASIL if YEDEK else KOK}{yol}">
 <meta name="theme-color" content="#082a20">
 {('<meta name="google-site-verification" content="' + I.GSC_DOGRULAMA + '">') if getattr(I, "GSC_DOGRULAMA", "") else ""}
 <meta property="og:locale" content="tr_TR">
@@ -292,7 +301,7 @@ def ana_sayfa():
             isletme["image"] = KOK + "foto/hero-1280.webp"
         semalar.insert(0, isletme)
     ek = "\n".join(f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False)}</script>' for s in semalar)
-    robots = "index, follow, max-image-preview:large" if HAZIR else "noindex, nofollow"
+    robots = "noindex, follow" if YEDEK else ("index, follow, max-image-preview:large" if HAZIR else "noindex, nofollow")
 
     hero_foto = foto("hero", "Çilingir ustası çelik kapıyı açarken ev sahibi kadın yanında bekliyor", "(max-width:1000px) 92vw, 560px", ilk=True) or bos("kapi", "Kapı açma fotoğrafı")
     guven_foto = foto("guven", "Çilingir ustası kapıyı açmadan önce ev sahibinin kimliğini kontrol ediyor", "(max-width:1000px) 92vw, 540px") or bos("kimlik", "Kimlik teyidi fotoğrafı")
@@ -429,7 +438,7 @@ def ana_sayfa():
 
 # ---------- alt sayfalar ----------
 def alt_sayfa(yol, baslik, aciklama, govde):
-    robots = "index, follow" if HAZIR else "noindex, nofollow"
+    robots = "noindex, follow" if YEDEK else ("index, follow" if HAZIR else "noindex, nofollow")
     return ust_bilgi(f"{baslik} — {I.FIRMA}", aciklama, yol, robots) + tepe(False) + f'''<main class="mc-sar mc-sar--dar">
 <article class="mc-yazi">
 <h1>{h(baslik)}</h1>
